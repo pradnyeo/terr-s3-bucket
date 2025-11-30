@@ -33,14 +33,14 @@ resource "aws_s3_bucket_acl" "pradnyeo-2_acl" {
   bucket = "aws_s3_bucket.pradnyeo-2.id"
   acl    = "private"
 }
-resource "aws_s3_bucket_versioning" "versioning" {
+resource "aws_s3_bucket_versioning" "versioning-2" {
   bucket = "aws_s3_bucket.pradnyeo-2.id"
   versioning_configration {
     status = "Enabled"
   }
 }
 
-resource "aws_s3_bucket_server_side_encryption_configuration" "default" {
+resource "aws_s3_bucket_server_side_encryption_configuration" "default-2" {
   bucket = aws_S3_bucket.pradnyeo-2.id
 
   rule {
